@@ -1,6 +1,7 @@
 # Hi, I'm Omar 👋
 
 **Full-Stack Software Engineer** · Next.js · React · TypeScript · Python · Laravel
+
 Mobile & Full-Stack Developer at **Zon Net Digital Solutions**, shipping 3 live EdTech products. Growing toward AI full-stack engineering.
 
 ### What I work on
